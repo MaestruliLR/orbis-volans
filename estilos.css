@@ -45,16 +45,26 @@ section { padding: 64px 0; }
 }
 .logo { width: min(540px, 82%); margin: 0 auto 18px; position: relative; z-index: 1; }
 .pregunta { font: 400 clamp(28px, 5vw, 42px)/1.2 "Lilita", sans-serif; color: #fff; text-shadow: 0 3px 0 #1c4f86; margin: 0 0 22px; }
-.pronto {
-	display: inline-block;
+.descargar {
+	display: inline-flex;
+	align-items: center;
+	gap: 16px;
 	background: var(--verde);
 	color: #fff;
-	font: 400 24px "Lilita", sans-serif;
-	padding: 12px 30px 14px;
+	text-decoration: none;
+	text-align: left;
+	font: 400 32px/1.1 "Lilita", sans-serif;
+	padding: 12px 38px 14px 30px;
 	border-radius: 40px;
 	box-shadow: 0 6px 0 #38820c;
 	position: relative; z-index: 1;
+	transition: transform .12s, box-shadow .12s;
 }
+.descargar small { display: block; font-size: 15px; opacity: .9; }
+.descargar .tri { border-left: 24px solid #fff; border-top: 15px solid transparent; border-bottom: 15px solid transparent; }
+.descargar:hover { transform: translateY(-2px); box-shadow: 0 8px 0 #38820c; }
+.descargar:active { transform: translateY(4px); box-shadow: 0 2px 0 #38820c; }
+.cierre { text-align: center; padding-bottom: 56px; }
 .flota { position: absolute; width: clamp(60px, 11vw, 150px); animation: flota 5s ease-in-out infinite; }
 .flota.a { left: 6%; top: 12%; }
 .flota.b { right: 7%; top: 9%; animation-delay: -1.5s; }
